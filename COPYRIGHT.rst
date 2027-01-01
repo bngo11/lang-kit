@@ -1,7 +1,7 @@
 Licensing
 =========
 
-This file documents the licensing information for lang-kit next.
+This file documents the licensing information for lang-kit q1_2027.
 
 The contents of this kit are free software; you can redistribute and/or modify
 it under the the terms of GNU General Public License version 2 as published by
@@ -37,4 +37,3 @@ Copyright
 | Copyright 1999-2027 Gentoo Foundation, Gentoo Authors, and
 | many independent contributors/authors as documented in the source code commit history.
 | Copyright 2017-2027 Sony Interactive Entertainment, Inc.
-| Copyright 2013-2027 Federico Moro (https://github.com/fmoro) and GitHub repository contributors.
