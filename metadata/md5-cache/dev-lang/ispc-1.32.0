@@ -1,0 +1,14 @@
+BDEPEND=sys-devel/bison sys-devel/flex examples? ( >=dev-util/ninja-1.10.0 ) dev-util/ninja dev-util/cmake
+DEFINED_PHASES=compile configure install prepare setup test unpack
+DEPEND=<sys-devel/clang-13:= || ( dev-lang/python:3.12 dev-lang/python:3.14 ) !!sys-devel/llvm:0
+DESCRIPTION=Intel SPMD Program Compiler
+EAPI=7
+HOMEPAGE=https://ispc.github.io/
+IUSE=examples
+KEYWORDS=*
+LICENSE=BSD BSD-2 UoI-NCSA
+RDEPEND=<sys-devel/clang-13:=
+SLOT=0
+SRC_URI=https://api.github.com/repos/ispc/ispc/tarball/v1.32.0 -> ispc-1.32.0.tar.gz
+_eclasses_=cmake	842e41478578690cb4b035483e89a615	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	llvm	53a03c6cda7448367b87d66c71238704	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	3c9ca3fcf7c239db0c2d770ade8609ad	python-any-r1	535228020ecaff41cf3539a63513bf58	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=d050336f0893c9333f22c2eb850529e0
