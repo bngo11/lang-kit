@@ -33,8 +33,8 @@ in `kit-fixups`_ as well as `metatools`_ itself.
 Copyright
 =========
 
-| Copyright 2008-2026 Funtoo Solutions, Inc.
-| Copyright 1999-2026 Gentoo Foundation, Gentoo Authors, and
+| Copyright 2008-2027 Funtoo Solutions, Inc.
+| Copyright 1999-2027 Gentoo Foundation, Gentoo Authors, and
 | many independent contributors/authors as documented in the source code commit history.
-| Copyright 2017-2026 Sony Interactive Entertainment, Inc.
-| Copyright 2013-2026 Federico Moro (https://github.com/fmoro) and GitHub repository contributors.
+| Copyright 2017-2027 Sony Interactive Entertainment, Inc.
+| Copyright 2013-2027 Federico Moro (https://github.com/fmoro) and GitHub repository contributors.
