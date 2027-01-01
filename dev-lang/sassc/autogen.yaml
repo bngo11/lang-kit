@@ -1,0 +1,9 @@
+sassc_rule:
+  generator: github-1
+  packages:
+    - sassc:
+        github:
+          user: sass
+          repo: sassc
+          query: tags
+          select: '^3\.\d+\.\d+$'

@@ -1,0 +1,15 @@
+BDEPEND=sys-devel/bison virtual/pkgconfig test? ( || ( dev-lang/python:3.12 dev-lang/python:3.14 ) ) >=app-portage/elt-patches-20170815 || ( >=sys-devel/automake-1.17:1.17 ) >=sys-devel/autoconf-2.71 >=sys-devel/libtool-2.4
+DEFINED_PHASES=configure install prepare setup
+DEPEND=pcre? ( dev-libs/libpcre2:= ) ccache? ( sys-libs/zlib:= )
+DESCRIPTION=Simplified Wrapper and Interface Generator
+EAPI=8
+HOMEPAGE=https://www.swig.org/ https://github.com/swig/swig
+IUSE=ccache doc +pcre test
+KEYWORDS=*
+LICENSE=GPL-3+ BSD BSD-2
+RDEPEND=pcre? ( dev-libs/libpcre2:= ) ccache? ( sys-libs/zlib:= )
+RESTRICT=!test? ( test )
+SLOT=0
+SRC_URI=https://github.com/swig/swig/tarball/88649f559942c29a228fa783dd01581e217bcb20 -> swig-4.5.1-88649f5.tar.gz
+_eclasses_=autotools	619846d0d85ed5d3334692c0215a603e	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	libtool	5d35e1ee93a7edfd2052fe07b8771b95	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-any-r1	535228020ecaff41cf3539a63513bf58	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=ecab6da309c1b8aff7550c826a8b41e0
