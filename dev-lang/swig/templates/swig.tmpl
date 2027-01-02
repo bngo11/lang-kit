@@ -4,7 +4,7 @@ EAPI=8
 
 PYTHON_COMPAT=( python3+ )
 
-inherit autotools flag-o-matic python-any-r1 toolchain-funcs
+inherit flag-o-matic python-any-r1 toolchain-funcs
 
 DESCRIPTION="Simplified Wrapper and Interface Generator"
 HOMEPAGE="https://www.swig.org/ https://github.com/swig/swig"
@@ -29,25 +29,20 @@ BDEPEND="
 
 DOCS=( ANNOUNCE CHANGES CHANGES.current README TODO )
 
-post_src_unpack() {
-	if [ ! -d "${S}" ]; then
-		mv "${WORKDIR}"/{{github_user}}-* "${S}" || die
-	fi
-}
-
 pkg_setup() {
 	use test && python-any-r1_pkg_setup
-}
-
-src_prepare() {
-	default
-	eautoreconf
 }
 
 src_configure() {
 	filter-lto
 	append-flags -fno-strict-aliasing
-	econf 		PKGCONFIG="$(tc-getPKG_CONFIG)" 		--without-maximum-compile-warnings 		$(use_enable ccache) 		$(use_with pcre) 		--without-alllang
+	econf \
+		PKGCONFIG="$(tc-getPKG_CONFIG)" \
+		--without-maximum-compile-warnings \
+		$(use_enable ccache) \
+		$(use_with pcre) \
+		--without-alllang \
+		--with-python
 }
 
 src_install() {

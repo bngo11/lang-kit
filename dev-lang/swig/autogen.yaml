@@ -1,9 +1,0 @@
-swig_rule:
-  generator: github-1
-  packages:
-    - swig:
-        github:
-          user: swig
-          repo: swig
-          query: tags
-          select: '^v\d+\.\d+\.\d+$'
